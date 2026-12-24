@@ -31,7 +31,7 @@ An AI coach that teaches beginners by **demonstrating live in the app**, not jus
 
 `Next.js` `TypeScript` `Vercel AI SDK` `OpenAI` `Supabase` `Turborepo`
 
-### [TechInterviewAI](https://techinterview-ai.vercel.app/)
+### [TechInterviewAI](https://techinterview-ai.vercel.app/) · [Repo](https://github.com/Udbhav9628/AI-Interview)
 A **voice-based AI mock interviewer** that remembers each candidate across sessions.
 - **RAG memory**: past answers are embedded in per-user Pinecone namespaces and retrieved each turn to revisit weak spots
 - LLM evaluator scores each topic and builds a study plan that shapes the next interview
